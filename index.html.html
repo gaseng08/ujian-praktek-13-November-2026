@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechLearn - Belajar Teknologi Lebih Mudah</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Gaya klasik sederhana ala proyek siswa */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #222222;
+      background-color: #ffffff;
+    }
+
+    .card-highlight {
+      outline: 2px solid #222222;
+      background-color: #f5f5f5;
+    }
+  </style>
+</head>
+<body class="bg-white text-neutral-800 antialiased">
+
+  <!-- Header / Navbar -->
+  <header class="border-b border-neutral-300 bg-white sticky top-0 z-20">
+    <div class="max-w-4xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-2">
+      <a href="#top" class="text-xl font-bold tracking-tight text-neutral-900">TechLearn</a>
+      <nav class="flex items-center gap-5 text-sm text-neutral-700">
+        <a href="#top" class="hover:underline hover:text-black">Home</a>
+        <a href="#artikel" class="hover:underline hover:text-black">Artikel</a>
+        <a href="#kategori" class="hover:underline hover:text-black">Kategori</a>
+        <a href="#about" class="hover:underline hover:text-black">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative w-full min-h-[280px] bg-neutral-800 text-white flex items-center overflow-hidden border-b border-neutral-300">
+    <!-- Latar belakang pola kisi geometris arsitektur monokrom -->
+    <svg class="absolute inset-0 w-full h-full object-cover opacity-45" viewBox="0 0 800 320" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <rect width="800" height="320" fill="#d4d4d4" />
+      <g stroke="#1f1f1f" stroke-width="1.6" fill="none">
+        <!-- Kisi diagonal arsitektur -->
+        <line x1="-100" y1="0" x2="320" y2="320" />
+        <line x1="60" y1="0" x2="480" y2="320" />
+        <line x1="220" y1="0" x2="640" y2="320" />
+        <line x1="380" y1="0" x2="800" y2="320" />
+        <line x1="540" y1="0" x2="900" y2="275" />
+        <line x1="700" y1="0" x2="900" y2="155" />
+
+        <line x1="900" y1="0" x2="480" y2="320" />
+        <line x1="740" y1="0" x2="320" y2="320" />
+        <line x1="580" y1="0" x2="160" y2="320" />
+        <line x1="420" y1="0" x2="0" y2="320" />
+        <line x1="260" y1="0" x2="-100" y2="275" />
+        <line x1="100" y1="0" x2="-100" y2="155" />
+
+        <!-- Garis penopang horizontal -->
+        <line x1="0" y1="64" x2="800" y2="64" />
+        <line x1="0" y1="128" x2="800" y2="128" />
+        <line x1="0" y1="192" x2="800" y2="192" />
+        <line x1="0" y1="256" x2="800" y2="256" />
+      </g>
+    </svg>
+
+    <div class="relative z-10 max-w-4xl w-full mx-auto px-4 py-10">
+      <h1 class="text-2xl sm:text-3xl font-bold mb-2.5 text-white">Belajar Teknologi Lebih Mudah</h1>
+      <p class="text-sm sm:text-base text-neutral-100 max-w-xl mb-5 leading-relaxed">
+        Temukan artikel dan tutorial tentang AI, programming, web development, dan teknologi.
+      </p>
+      <a href="#artikel" class="inline-block bg-white text-neutral-900 border border-neutral-900 px-4 py-2 text-sm font-bold rounded hover:bg-neutral-200 transition-colors">
+        Mulai Membaca
+      </a>
+    </div>
+  </section>
+
+  <!-- Konten Utama -->
+  <main id="artikel" class="max-w-4xl mx-auto px-4 py-8">
+
+    <!-- Section Artikel Pilihan -->
+    <section class="mb-9">
+      <h2 class="text-xl font-bold pb-2 mb-4 border-b border-neutral-300">Artikel Pilihan</h2>
+      <div id="featuredCard" data-kategori="ai machine-learning" class="border border-neutral-300 bg-neutral-50 p-4 rounded flex flex-col md:flex-row gap-5 items-start">
+        <div class="flex-1">
+          <span class="inline-block text-[11px] font-bold tracking-wider uppercase bg-neutral-200 text-neutral-800 px-2 py-0.5 mb-2 rounded-sm">
+            ARTIFICIAL INTELLIGENCE
+          </span>
+          <h3 class="text-xl font-bold mb-2 text-neutral-900">Memahami Machine Learning untuk Pemula</h3>
+          <p class="text-sm text-neutral-700 mb-4 leading-relaxed">
+            Pelajari konsep dasar machine learning dan bagaimana komputer dapat belajar dari data.
+          </p>
+          <button type="button"
+            onclick="bukaArtikel('ARTIFICIAL INTELLIGENCE', 'Memahami Machine Learning untuk Pemula', 'Machine learning adalah cabang dari kecerdasan buatan (AI) yang berfokus pada pengembangan sistem yang mampu belajar dari data, mengenali pola, dan membuat keputusan secara mandiri tanpa harus diprogram secara eksplisit untuk setiap aturan.')"
+            class="bg-white text-neutral-900 border border-neutral-800 px-3.5 py-1.5 text-sm font-bold rounded hover:bg-neutral-200 transition-colors">
+            Baca Artikel
+          </button>
+        </div>
+
+        <!-- Gambar gedung/kota metropolitan hitam-putih (monokrom) dengan variasi sudut -->
+        <div class="w-full md:w-64 h-44 border border-neutral-300 rounded overflow-hidden shrink-0 bg-neutral-200">
+          <svg class="w-full h-full" viewBox="0 0 260 180" xmlns="http://www.w3.org/2000/svg">
+            <!-- Langit monokrom -->
+            <rect width="260" height="180" fill="#e5e5e5" />
+            <!-- Gedung latar belakang jauh -->
+            <rect x="8" y="72" width="28" height="108" fill="#a3a3a3" />
+            <rect x="42" y="55" width="32" height="125" fill="#8c8c8c" />
+            <rect x="135" y="48" width="34" height="132" fill="#999999" />
+            <rect x="208" y="62" width="44" height="118" fill="#888888" />
+
+            <!-- Gedung utama bergaya metropolitan -->
+            <rect x="78" y="32" width="44" height="148" fill="#404040" />
+            <rect x="88" y="20" width="24" height="12" fill="#525252" />
+            <line x1="100" y1="6" x2="100" y2="20" stroke="#262626" stroke-width="2" />
+
+            <!-- Gedung kanan depan -->
+            <rect x="165" y="42" width="48" height="138" fill="#333333" />
+            <polygon points="165,42 213,30 213,42" fill="#525252" />
+
+            <!-- Gedung kiri depan -->
+            <rect x="20" y="88" width="48" height="92" fill="#595959" />
+
+            <!-- Jendela-jendela gedung -->
+            <g fill="#f5f5f5" opacity="0.65">
+              <rect x="85" y="40" width="5" height="6" />
+              <rect x="97" y="40" width="5" height="6" />
+              <rect x="109" y="40" width="5" height="6" />
+              <rect x="85" y="54" width="5" height="6" />
+              <rect x="97" y="54" width="5" height="6" />
+              <rect x="109" y="54" width="5" height="6" />
+              <rect x="85" y="68" width="5" height="6" />
+              <rect x="97" y="68" width="5" height="6" />
+              <rect x="109" y="68" width="5" height="6" />
+              <rect x="85" y="82" width="5" height="6" />
+              <rect x="97" y="82" width="5" height="6" />
+              <rect x="109" y="82" width="5" height="6" />
+
+              <rect x="174" y="52" width="6" height="6" />
+              <rect x="186" y="52" width="6" height="6" />
+              <rect x="198" y="52" width="6" height="6" />
+              <rect x="174" y="66" width="6" height="6" />
+              <rect x="186" y="66" width="6" height="6" />
+              <rect x="198" y="66" width="6" height="6" />
+              <rect x="174" y="80" width="6" height="6" />
+              <rect x="186" y="80" width="6" height="6" />
+              <rect x="198" y="80" width="6" height="6" />
+
+              <rect x="28" y="98" width="5" height="5" />
+              <rect x="40" y="98" width="5" height="5" />
+              <rect x="52" y="98" width="5" height="5" />
+              <rect x="28" y="110" width="5" height="5" />
+              <rect x="40" y="110" width="5" height="5" />
+              <rect x="52" y="110" width="5" height="5" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Artikel Terbaru -->
+    <section class="mb-9">
+      <h2 class="text-xl font-bold pb-2 mb-4 border-b border-neutral-300">Artikel Terbaru</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+        <!-- Kartu 1 -->
+        <article data-kategori="programming" class="article-card border border-neutral-300 bg-white p-4 rounded flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-[11px] font-bold tracking-wider uppercase bg-neutral-200 text-neutral-800 px-2 py-0.5 mb-2 rounded-sm">
+              PROGRAMMING
+            </span>
+            <h3 class="text-base font-bold mb-2 text-neutral-900">Belajar Python dari Dasar</h3>
+            <p class="text-sm text-neutral-700 mb-4 leading-relaxed">
+              Panduan sederhana untuk memahami dasar-dasar Python.
+            </p>
+          </div>
+          <button type="button"
+            onclick="bukaArtikel('PROGRAMMING', 'Belajar Python dari Dasar', 'Python adalah bahasa pemrograman populer yang mudah dibaca dan dipelajari pemula. Materi dasar meliputi variabel, tipe data, percabangan if-else, perulangan, serta fungsi sederhana.')"
+            class="text-left text-xs font-bold text-neutral-900 hover:underline">
+            Baca Selengkapnya &rarr;
+          </button>
+        </article>
+
+        <!-- Kartu 2 -->
+        <article data-kategori="web-development" class="article-card border border-neutral-300 bg-white p-4 rounded flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-[11px] font-bold tracking-wider uppercase bg-neutral-200 text-neutral-800 px-2 py-0.5 mb-2 rounded-sm">
+              WEB DEVELOPMENT
+            </span>
+            <h3 class="text-base font-bold mb-2 text-neutral-900">Mengenal HTML dan CSS</h3>
+            <p class="text-sm text-neutral-700 mb-4 leading-relaxed">
+              Memahami bagaimana HTML dan CSS digunakan untuk membuat website.
+            </p>
+          </div>
+          <button type="button"
+            onclick="bukaArtikel('WEB DEVELOPMENT', 'Mengenal HTML dan CSS', 'HTML berfungsi menyusun kerangka dan konten halaman web seperti judul, paragraf, dan gambar. Sementara itu, CSS mengatur tampilan visual seperti warna, ukuran huruf, jarak, dan tata letak responsif.')"
+            class="text-left text-xs font-bold text-neutral-900 hover:underline">
+            Baca Selengkapnya &rarr;
+          </button>
+        </article>
+
+        <!-- Kartu 3 -->
+        <article data-kategori="deep-learning ai" class="article-card border border-neutral-300 bg-white p-4 rounded flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-[11px] font-bold tracking-wider uppercase bg-neutral-200 text-neutral-800 px-2 py-0.5 mb-2 rounded-sm">
+              DEEP LEARNING
+            </span>
+            <h3 class="text-base font-bold mb-2 text-neutral-900">Apa Itu Neural Network?</h3>
+            <p class="text-sm text-neutral-700 mb-4 leading-relaxed">
+              Mengenal konsep neural network dengan penjelasan yang sederhana.
+            </p>
+          </div>
+          <button type="button"
+            onclick="bukaArtikel('DEEP LEARNING', 'Apa Itu Neural Network?', 'Neural network adalah metode dalam deep learning yang meniru cara kerja jaringan saraf manusia. Terdiri dari lapisan input, hidden layer, dan output untuk mengenali gambar, suara, maupun teks.')"
+            class="text-left text-xs font-bold text-neutral-900 hover:underline">
+            Baca Selengkapnya &rarr;
+          </button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Section Kategori -->
+    <section id="kategori" class="mb-6">
+      <div class="flex items-center justify-between pb-2 mb-4 border-b border-neutral-300">
+        <h2 class="text-xl font-bold">Kategori</h2>
+        <button type="button" id="resetFilterBtn" onclick="resetKategori()" class="hidden text-xs text-neutral-600 underline hover:text-black">
+          Tampilkan Semua
+        </button>
+      </div>
+      <div class="flex flex-wrap gap-2.5">
+        <button type="button" onclick="pilihKategori('ai', this)" class="cat-pill border border-neutral-400 bg-neutral-100 hover:bg-neutral-200 px-3.5 py-1.5 text-sm rounded">
+          AI
+        </button>
+        <button type="button" onclick="pilihKategori('machine-learning', this)" class="cat-pill border border-neutral-400 bg-neutral-100 hover:bg-neutral-200 px-3.5 py-1.5 text-sm rounded">
+          Machine Learning
+        </button>
+        <button type="button" onclick="pilihKategori('deep-learning', this)" class="cat-pill border border-neutral-400 bg-neutral-100 hover:bg-neutral-200 px-3.5 py-1.5 text-sm rounded">
+          Deep Learning
+        </button>
+        <button type="button" onclick="pilihKategori('programming', this)" class="cat-pill border border-neutral-400 bg-neutral-100 hover:bg-neutral-200 px-3.5 py-1.5 text-sm rounded">
+          Programming
+        </button>
+        <button type="button" onclick="pilihKategori('web-development', this)" class="cat-pill border border-neutral-400 bg-neutral-100 hover:bg-neutral-200 px-3.5 py-1.5 text-sm rounded">
+          Web Development
+        </button>
+      </div>
+      <p id="statusKategori" class="text-xs text-neutral-600 mt-2.5 hidden"></p>
+    </section>
+
+  </main>
+
+  <!-- Footer / About -->
+  <footer id="about" class="border-t border-neutral-300 bg-neutral-100 py-6 px-4 text-sm">
+    <div class="max-w-4xl mx-auto">
+      <div class="mb-4">
+        <h3 class="text-base font-bold text-neutral-900 mb-1">TechLearn</h3>
+        <p class="text-neutral-700">Belajar teknologi dengan cara yang sederhana.</p>
+      </div>
+      <div class="text-xs text-neutral-600 border-t border-neutral-300 pt-3">
+        2026 TechLearn
+      </div>
+    </div>
+  </footer>
+
+  <!-- Popup / Modal Baca Artikel Sederhana -->
+  <div id="modalArtikel" class="hidden fixed inset-0 bg-black/50 z-30 items-center justify-center p-4" onclick="tutupModalLuar(event)">
+    <div class="bg-white border border-neutral-400 rounded max-w-lg w-full p-5">
+      <span id="modalTag" class="inline-block text-[11px] font-bold tracking-wider uppercase bg-neutral-200 text-neutral-800 px-2 py-0.5 mb-2 rounded-sm">
+        KATEGORI
+      </span>
+      <h3 id="modalJudul" class="text-lg font-bold text-neutral-900 mb-2">Judul Artikel</h3>
+      <p id="modalIsi" class="text-sm text-neutral-700 leading-relaxed mb-5">Ringkasan artikel.</p>
+      <div class="flex justify-end">
+        <button type="button" onclick="tutupArtikel()" class="bg-white text-neutral-900 border border-neutral-800 px-4 py-1.5 text-sm font-bold rounded hover:bg-neutral-200">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Menampilkan popup ringkasan artikel
+    function bukaArtikel(tag, judul, isi) {
+      document.getElementById("modalTag").textContent = tag;
+      document.getElementById("modalJudul").textContent = judul;
+      document.getElementById("modalIsi").textContent = isi;
+      const modal = document.getElementById("modalArtikel");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    // Menutup popup artikel
+    function tutupArtikel() {
+      const modal = document.getElementById("modalArtikel");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function tutupModalLuar(event) {
+      if (event.target.id === "modalArtikel") {
+        tutupArtikel();
+      }
+    }
+
+    // Menyorot artikel berdasarkan kategori yang diklik
+    function pilihKategori(kategori, tombol) {
+      const pills = document.querySelectorAll(".cat-pill");
+      pills.forEach(p => {
+        p.classList.remove("bg-neutral-800", "text-white", "border-neutral-800");
+        p.classList.add("bg-neutral-100", "text-neutral-800", "border-neutral-400");
+      });
+
+      tombol.classList.remove("bg-neutral-100", "text-neutral-800", "border-neutral-400");
+      tombol.classList.add("bg-neutral-800", "text-white", "border-neutral-800");
+
+      const semuaKartu = [
+        document.getElementById("featuredCard"),
+        ...document.querySelectorAll(".article-card")
+      ];
+
+      let jumlahCocok = 0;
+      semuaKartu.forEach(kartu => {
+        const daftarKategori = kartu.getAttribute("data-kategori") || "";
+        if (daftarKategori.includes(kategori)) {
+          kartu.classList.add("card-highlight");
+          kartu.style.opacity = "1";
+          jumlahCocok++;
+        } else {
+          kartu.classList.remove("card-highlight");
+          kartu.style.opacity = "0.45";
+        }
+      });
+
+      const status = document.getElementById("statusKategori");
+      status.textContent = "Menyorot " + jumlahCocok + " artikel untuk kategori: " + tombol.textContent.trim();
+      status.classList.remove("hidden");
+      document.getElementById("resetFilterBtn").classList.remove("hidden");
+
+      document.getElementById("artikel").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Mengembalikan tampilan semua artikel ke kondisi normal
+    function resetKategori() {
+      const pills = document.querySelectorAll(".cat-pill");
+      pills.forEach(p => {
+        p.classList.remove("bg-neutral-800", "text-white", "border-neutral-800");
+        p.classList.add("bg-neutral-100", "text-neutral-800", "border-neutral-400");
+      });
+
+      const semuaKartu = [
+        document.getElementById("featuredCard"),
+        ...document.querySelectorAll(".article-card")
+      ];
+
+      semuaKartu.forEach(kartu => {
+        kartu.classList.remove("card-highlight");
+        kartu.style.opacity = "1";
+      });
+
+      document.getElementById("statusKategori").classList.add("hidden");
+      document.getElementById("resetFilterBtn").classList.add("hidden");
+    }
+  </script>
+</body>
+</html>
